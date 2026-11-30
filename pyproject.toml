@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-status-light"
+version = "0.1.0"
+description = "Show the status of local Codex sessions on an RGB light"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+
+[project.optional-dependencies]
+openrgb = ["openrgb-python>=0.3,<1"]
+
+[project.scripts]
+codex-status-light = "statuslight.__main__:main"
+
+[tool.setuptools]
+packages = ["statuslight"]
