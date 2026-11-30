@@ -1,0 +1,4 @@
+{
+  "backend": "command",
+  "command": ["/absolute/path/to/your-rgb-tool", "set-color", "{hex}"]
+}

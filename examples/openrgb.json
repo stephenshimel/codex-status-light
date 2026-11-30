@@ -1,0 +1,6 @@
+{
+  "backend": "openrgb",
+  "host": "127.0.0.1",
+  "port": 6742,
+  "device": "Replace with the exact name from OpenRGB"
+}

@@ -1,0 +1,5 @@
+{
+  "backend": "razer",
+  "poll_seconds": 2,
+  "refresh_seconds": 20
+}
